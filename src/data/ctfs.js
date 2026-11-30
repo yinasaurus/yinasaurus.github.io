@@ -5,16 +5,21 @@
  */
 export const CTFS = [
   {
-    name: '[Placeholder] Night Shift CTF',
+    name: 'My Printer has a Secret',
+    event: 'TISC 2026',
     year: 2026,
-    categories: ['forensics', 'web'],
-    summary: 'Replace this. One line on what you solved. This card links to a placeholder writeup.',
-    writeup: 'placeholder-night-shift',
+    categories: ['forensics', 'osint'],
+    summary:
+      'A colour barcode and yellow printer dots unlocked an OSINT flag: username, grey pants, MS-18E.',
+    writeup: 'printer-secret',
   },
   {
-    name: '[Placeholder] No-writeup CTF',
+    name: 'Lion City Layover',
+    event: 'TISC 2026',
     year: 2026,
-    categories: ['crypto'],
-    summary: 'Replace this. One line, and no writeup link, so the card does not grow an empty button.',
+    categories: ['web', 'crypto'],
+    summary:
+      'Postcard keys, a maze ticket, and a WASM cartridge whose last section the kiosk actually ran.',
+    writeup: 'lion-city-layover',
   },
 ]

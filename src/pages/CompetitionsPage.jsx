@@ -16,11 +16,23 @@ function tabFromQuery(value) {
 export function CompetitionsPage() {
   const [params, setParams] = useSearchParams()
   const active = tabFromQuery(params.get('tab'))
+  const events = [...new Set(CTFS.map((entry) => entry.event).filter(Boolean))]
+  const selectedEvent = params.get('ctf') || 'all'
+  const shownCtfs =
+    selectedEvent === 'all' ? CTFS : CTFS.filter((entry) => entry.event === selectedEvent)
 
   const select = (id) => {
     const next = new URLSearchParams(params)
     if (id === 'hackathons') next.delete('tab')
     else next.set('tab', id)
+    setParams(next, { replace: true })
+  }
+
+  const selectEvent = (event) => {
+    const next = new URLSearchParams(params)
+    next.set('tab', 'ctfs')
+    if (event === 'all') next.delete('ctf')
+    else next.set('ctf', event)
     setParams(next, { replace: true })
   }
 
@@ -85,21 +97,49 @@ export function CompetitionsPage() {
               ))}
             </ul>
           ) : (
-            <ul className="grid min-w-0 items-stretch gap-7 md:grid-cols-2">
-              {CTFS.map((entry, index) => (
-                <li key={`${entry.name}-${entry.year}`} className="min-w-0">
-                  <CompetitionCard
-                    index={index}
-                    title={entry.name}
-                    year={entry.year}
-                    writeupHref={entry.writeup ? `/competitions/ctf/${entry.writeup}` : ''}
-                  >
-                    <p>{entry.summary}</p>
-                    <TechRow tags={entry.categories} />
-                  </CompetitionCard>
-                </li>
-              ))}
-            </ul>
+            <>
+              <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Filter by CTF">
+                {['all', ...events].map((event) => {
+                  const selected = selectedEvent === event
+                  const label = event === 'all' ? 'All' : event
+                  return (
+                    <button
+                      key={event}
+                      type="button"
+                      aria-pressed={selected}
+                      onClick={() => selectEvent(event)}
+                      className={`micro min-h-11 border-2 px-3 focus-visible:ring-2 focus-visible:ring-volt focus-visible:ring-offset-2 focus-visible:outline-none ${
+                        selected
+                          ? 'border-ink bg-ink text-paper dark:border-jade dark:bg-jade dark:text-void'
+                          : 'border-ink/30 bg-transparent text-ink hover:border-ink dark:border-bone/30 dark:text-bone dark:hover:border-bone'
+                      }`}
+                    >
+                      {label}
+                    </button>
+                  )
+                })}
+              </div>
+              {shownCtfs.length === 0 ? (
+                <p className="text-ink/60 dark:text-bone/60">Nothing from that CTF yet.</p>
+              ) : (
+                <ul className="grid min-w-0 items-stretch gap-7 md:grid-cols-2">
+                  {shownCtfs.map((entry, index) => (
+                    <li key={`${entry.event}-${entry.name}-${entry.year}`} className="min-w-0">
+                      <CompetitionCard
+                        index={index}
+                        eyebrow={entry.event}
+                        title={entry.name}
+                        year={entry.year}
+                        writeupHref={entry.writeup ? `/competitions/ctf/${entry.writeup}` : ''}
+                      >
+                        <p>{entry.summary}</p>
+                        <TechRow tags={entry.categories} />
+                      </CompetitionCard>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </>
           )}
         </div>
       </Section>

@@ -29,7 +29,7 @@ export function CtfWriteupPage() {
       >
         ← Back to CTFs
       </Link>
-      <p className="micro mt-8 text-punch">{writeup.ctf}</p>
+      <p className="mt-8 font-mono text-sm font-bold tracking-wide text-punch">{writeup.ctf}</p>
       <h1 className="mt-3 text-[1.85rem] leading-[1.08] font-bold break-words sm:text-4xl md:text-5xl">
         {writeup.title}
       </h1>
