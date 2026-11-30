@@ -22,7 +22,7 @@ export function ProjectsGrid() {
         index="01"
         label="Projects"
         accent="text-punch"
-        title="All public repos"
+        title="Projects"
         lead="Newest first. Tap a card for the stack and the longer story — featured three are on the home page."
       />
 

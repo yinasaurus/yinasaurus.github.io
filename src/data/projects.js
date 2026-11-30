@@ -1,5 +1,5 @@
 import generated from './github-projects.json'
-import { FEATURED_BLURBS, PINNED } from './project-config.js'
+import { EXTRA_PROJECTS, FEATURED_BLURBS, PINNED } from './project-config.js'
 
 export {
   ACCENTS,
@@ -13,7 +13,11 @@ export {
   TECH_OVERRIDES,
 } from './project-config.js'
 
-export const PROJECTS = generated.projects ?? []
+const extraIds = new Set(EXTRA_PROJECTS.map((project) => project.id))
+export const PROJECTS = [
+  ...EXTRA_PROJECTS,
+  ...(generated.projects ?? []).filter((project) => !extraIds.has(project.id)),
+]
 export const PROJECTS_FETCHED_AT = generated.fetchedAt ?? null
 
 /** Homepage featured row: pin order from `PINNED`, at most three, skip missing. */

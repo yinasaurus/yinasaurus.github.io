@@ -14,14 +14,41 @@
 export const GITHUB_LOGIN = 'yinasaurus'
 
 /** Homepage featured row — order is display order. Missing repos are skipped. */
-export const PINNED = ['naisc', 'hack-for-humanity', 'splendor']
+export const PINNED = ['hackathon-hebbian-rua', 'hack-for-humanity', 'splendor']
 
 /** One-line impact copy for the homepage featured cards. */
 export const FEATURED_BLURBS = {
+  'hackathon-hebbian-rua':
+    'Simulated SO-101 dish rack for the Hebbian × Gemini Robotics hackathon. The fork goes into the caddy handle-first.',
   naisc: 'Drift detection so a Singtel churn model stays accurate when the data shifts.',
   'hack-for-humanity': 'Clinic-connected meal companion for anorexia-supportive care.',
   splendor: 'Java Splendor engine with console + web UIs and three AI difficulties.',
 }
+
+/**
+ * Projects that are not under yinasaurus. Kept here so a GitHub refresh
+ * cannot drop them. Listed ahead of the generated repos.
+ */
+export const EXTRA_PROJECTS = [
+  {
+    id: 'hackathon-hebbian-rua',
+    name: 'hackathon-hebbian-rua',
+    title: 'Dish rack',
+    blurb:
+      'A simulated SO-101 racks dishes for the Hebbian × Gemini Robotics hackathon. The piece working now sets a fork into the cutlery caddy, handle first.',
+    details:
+      'Team project on a MuJoCo SO-101, driven through RUA. The task is a dish rack, and cutlery comes first. The fork is held tines-up and lowered handle-first into a caddy compartment, then released. Spoon, teaspoon, and knife use that same place. Chopsticks, plates, and bowls are later.',
+    tech: ['Python', 'MuJoCo', 'Gemini', 'RUA'],
+    languages: ['Python'],
+    frameworks: ['MuJoCo'],
+    language: 'Python',
+    accent: 'volt',
+    repo: 'https://github.com/voshch/hackathon-hebbian-rua',
+    live: null,
+    updatedAt: '2026-11-30T00:00:00Z',
+    media: { type: 'none', src: '' },
+  },
+]
 
 export const EXCLUDE_REPOS = [
   'vvc-telebot',

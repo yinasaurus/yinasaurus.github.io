@@ -1,6 +1,39 @@
 {
-  "fetchedAt": "2026-11-21T12:35:11.835Z",
+  "fetchedAt": "2026-11-30T10:14:35.401Z",
   "projects": [
+    {
+      "id": "raincheck",
+      "name": "raincheck",
+      "title": "Raincheck",
+      "blurb": "Weather-adaptive loan relief for smallholder farmers. Advisory drought risk, deterministic rainfall trigger. SLAY HACKS 2026.",
+      "details": "Weather-adaptive loans for smallholder rice farmers.  The rainfall record, the drought-stress proxy, and the risk API are in place, and a local contract can record a loan and one relief event per season.  The farmer and lender screens are in .",
+      "tech": [
+        "React",
+        "Tailwind CSS",
+        "Vite",
+        "Python",
+        "TypeScript"
+      ],
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "frameworks": [
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "language": "Python",
+      "accent": "volt",
+      "repo": "https://github.com/yinasaurus/raincheck",
+      "live": null,
+      "updatedAt": "2026-11-23T05:02:21Z",
+      "media": {
+        "type": "none",
+        "src": ""
+      },
+      "image": "/projects/raincheck.png"
+    },
     {
       "id": "aura-astronaut-health-twin",
       "name": "aura-astronaut-health-twin",
@@ -375,8 +408,8 @@
       "id": "organicchemgame",
       "name": "organicchemgame",
       "title": "Organic Chem Game",
-      "blurb": "Unofficial practice app for Singapore chemistry students: Synthesis Route (organic pathways) and Virtual Lab (practical skills).  Built as a portfolio / learning project — not affiliated with SEAB or Cambridge Assessment.",
-      "details": "Unofficial practice app for Singapore chemistry students: Synthesis Route (organic pathways) and Virtual Lab (practical skills).  Built as a portfolio / learning project — not affiliated with SEAB or Cambridge Assessment.",
+      "blurb": "A public TypeScript project.",
+      "details": "A public TypeScript project.",
       "tech": [
         "TypeScript"
       ],
@@ -399,8 +432,8 @@
       "id": "medibuddy",
       "name": "medibuddy",
       "title": "Medibuddy",
-      "blurb": "Smart AI nurse dashboard — Huawei Tech4City 2026 | AI for Health",
-      "details": "Smart AI nurse dashboard — Huawei Tech4City 2026 | AI for Health",
+      "blurb": "A public Python project.",
+      "details": "A public Python project.",
       "tech": [
         "Python"
       ],
