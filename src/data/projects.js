@@ -1,5 +1,5 @@
 import generated from './github-projects.json'
-import { EXTRA_PROJECTS, FEATURED_BLURBS, MEDIA_OVERRIDES, PINNED } from './project-config.js'
+import { EXTRA_PROJECTS, FEATURED_BLURBS, MEDIA_OVERRIDES, PINNED, TECH_OVERRIDES } from './project-config.js'
 
 export {
   ACCENTS,
@@ -13,14 +13,16 @@ export {
   TECH_OVERRIDES,
 } from './project-config.js'
 
-function withMedia(project) {
+function withConfig(project) {
   const media = MEDIA_OVERRIDES[project.name]
-  if (!media) return project
-  const videoId = media.type === 'youtube' ? media.src : ''
+  const tech = TECH_OVERRIDES[project.name]
+  const videoId = media?.type === 'youtube' ? media.src : ''
+  if (!media && !tech) return project
   return {
     ...project,
-    media,
-    live: videoId ? `https://www.youtube.com/watch?v=${videoId}` : project.live,
+    ...(media ? { media } : {}),
+    ...(tech ? { tech } : {}),
+    ...(videoId ? { live: `https://www.youtube.com/watch?v=${videoId}` } : {}),
   }
 }
 
@@ -28,7 +30,7 @@ const extraIds = new Set(EXTRA_PROJECTS.map((project) => project.id))
 export const PROJECTS = [
   ...EXTRA_PROJECTS,
   ...(generated.projects ?? []).filter((project) => !extraIds.has(project.id)),
-].map(withMedia)
+].map(withConfig)
 export const PROJECTS_FETCHED_AT = generated.fetchedAt ?? null
 
 /** Homepage featured row: pin order from `PINNED`, at most three, skip missing. */

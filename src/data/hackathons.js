@@ -58,7 +58,9 @@ export const HACKATHONS = [
     role: 'Team of four.',
     learned: 'The AI can observe a meal photo. The clinician still makes the care decision.',
     links: {
+      repo: 'https://github.com/yinasaurus/hack-for-humanity',
       devpost: 'https://devpost.com/software/buddi-tyw2co',
+      demo: 'https://www.youtube.com/watch?v=YRm5mxsqZb0',
     },
     tech: ['React', 'Expo', 'Gemini'],
   },
@@ -75,7 +77,7 @@ export const HACKATHONS = [
       devpost: 'https://devpost.com/software/buddi-5m2k4a',
       demo: 'https://www.youtube.com/watch?v=YRm5mxsqZb0',
     },
-    tech: ['React', 'Express', 'OpenAI'],
+    tech: ['React', 'Express', 'Gemini'],
   },
   {
     name: 'Shopping Copilot',

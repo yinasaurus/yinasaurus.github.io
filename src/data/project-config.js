@@ -68,6 +68,7 @@ export const MEDIA_OVERRIDES = {
 /** Replace the auto-detected badge list for a repo when Linguist/deps get it wrong. */
 export const TECH_OVERRIDES = {
   naisc: ['LightGBM', 'NumPy', 'Pandas', 'Python'],
+  'hack-for-humanity': ['Node.js', 'Express', 'Gemini', 'JavaScript', 'TypeScript'],
 }
 
 /** Optional display names when kebab-case looks awkward. */
