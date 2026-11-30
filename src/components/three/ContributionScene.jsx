@@ -18,7 +18,7 @@ const MAX_H = 3.4
 const ELEVATION = (42 * Math.PI) / 180
 const YAW = (28 * Math.PI) / 180
 const DIST = 56
-const FRUSTUM_PAD = 1.06
+const FRUSTUM_PAD = 1.22
 function cubeHeight(count, max) {
   if (count <= 0) return EMPTY_H
   return EMPTY_H + 0.12 + (count / Math.max(max, 1)) * (MAX_H - EMPTY_H - 0.12)
@@ -193,7 +193,7 @@ export default function ContributionScene({
         shadows={false}
         orthographic
         camera={{ manual: true, near: 0.1, far: 250, zoom: 1 }}
-        gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
+        gl={{ antialias: true, alpha: true, powerPreference: 'high-performance', preserveDrawingBuffer: true }}
         onPointerMissed={() => setHover(null)}
       >
         <CalendarCamera weeks={weeks} frameH={frameH} />

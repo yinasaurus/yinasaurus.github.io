@@ -3,7 +3,7 @@ import { useReducedMotion } from 'framer-motion'
 import { useTheme } from '../context/theme-context'
 import { SITE } from '../data/site'
 import { useGithubActivity } from '../hooks/useGithubActivity'
-import { useIsWide } from '../hooks/useMediaQuery'
+import { useMediaQuery } from '../hooks/useMediaQuery'
 import { webglAvailable } from '../lib/webgl'
 import { ContributionHeatmap } from './ContributionHeatmap'
 import { Section, SectionHeader } from './Section'
@@ -13,7 +13,7 @@ const ContributionScene = lazy(() => import('./three/ContributionScene'))
 
 export function GithubActivity() {
   const { isDark } = useTheme()
-  const isWide = useIsWide()
+  const isWide = useMediaQuery('(min-width: 720px)')
   const reducedMotion = useReducedMotion()
   const { data, status } = useGithubActivity()
   const days = data.days ?? []

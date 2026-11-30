@@ -19,7 +19,7 @@ export function ContributionHeatmap({ days, isDark = false }) {
   const boardW = weeks * (CELL + 1) - 1
 
   return (
-    <div className="w-full min-w-0">
+    <div className="mx-auto w-fit max-w-full min-w-0">
       <p className="micro mb-2 text-ink/55 dark:text-bone/55">Swipe the year →</p>
       <div className="relative">
         <div
