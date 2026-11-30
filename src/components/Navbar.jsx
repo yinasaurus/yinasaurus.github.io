@@ -16,7 +16,11 @@ export function Navbar() {
   const location = useLocation()
   const go = useWipeNavigate()
   const sectionActive = useActiveSection(SECTION_IDS)
-  const active = location.pathname.startsWith('/projects') ? 'projects' : sectionActive
+  const active = location.pathname.startsWith('/competitions')
+    ? 'competitions'
+    : location.pathname.startsWith('/projects')
+      ? 'projects'
+      : sectionActive
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 16)
@@ -28,8 +32,8 @@ export function Navbar() {
   const onNav = (event, link) => {
     event.preventDefault()
     setMenuOpen(false)
-    if (link.to === '/projects') {
-      go('/projects')
+    if (link.to) {
+      go(link.to)
       return
     }
     if (location.pathname !== '/') {
@@ -61,7 +65,7 @@ export function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 sm:px-10">
-        <a href="/" onClick={onHome} className="flex min-h-11 min-w-0 items-center gap-2.5 focus-visible:ring-2 focus-visible:ring-volt focus-visible:ring-offset-2 focus-visible:outline-none">
+        <a href="/" onClick={onHome} className="flex min-h-11 min-w-0 shrink-0 items-center gap-2.5 focus-visible:ring-2 focus-visible:ring-volt focus-visible:ring-offset-2 focus-visible:outline-none">
           <BrandMark />
           <span className="truncate font-display text-base font-bold md:text-lg">
             {SITE.name}
@@ -69,7 +73,7 @@ export function Navbar() {
           </span>
         </a>
 
-        <ul className="hidden items-center gap-8 md:flex">
+        <ul className="hidden items-center gap-6 lg:flex xl:gap-8">
           {NAV_LINKS.map((link) => (
             <li key={link.id}>
               <a
@@ -112,7 +116,7 @@ export function Navbar() {
             onClick={() => setMenuOpen((open) => !open)}
             aria-label="Toggle menu"
             aria-expanded={menuOpen}
-            className="flex h-11 w-11 items-center justify-center border-2 border-ink focus-visible:ring-2 focus-visible:ring-volt focus-visible:outline-none md:hidden dark:border-bone"
+            className="flex h-11 w-11 items-center justify-center border-2 border-ink focus-visible:ring-2 focus-visible:ring-volt focus-visible:outline-none lg:hidden dark:border-bone"
           >
             <span className="flex flex-col gap-[3px]">
               <span className={`block h-0.5 w-4 bg-current ${menuOpen ? 'hidden' : ''}`} />
@@ -131,7 +135,7 @@ export function Navbar() {
             animate={{ height: 'auto' }}
             exit={{ height: 0 }}
             transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
-            className="overflow-hidden border-t-2 border-ink bg-paper md:hidden dark:border-bone/70 dark:bg-void"
+            className="overflow-hidden border-t-2 border-ink bg-paper lg:hidden dark:border-bone/70 dark:bg-void"
           >
             <ul className="px-6 py-4">
               {NAV_LINKS.map((link, i) => (

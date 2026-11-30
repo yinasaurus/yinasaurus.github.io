@@ -317,4 +317,60 @@ html.dark .site-cursor svg {
   .rule {
     @apply border-t-2 border-ink/15 dark:border-bone/15;
   }
+
+  .writeup {
+    @apply text-base leading-relaxed text-ink/80 dark:text-bone/80;
+  }
+
+  .writeup > * + * {
+    margin-top: 1rem;
+  }
+
+  .writeup a {
+    @apply border-b-2 border-ink hover:border-punch hover:text-punch dark:border-bone;
+  }
+
+  .writeup p,
+  .writeup li {
+    overflow-wrap: anywhere;
+  }
+
+  .writeup pre {
+    @apply border-2 border-ink bg-ink p-4 text-paper dark:border-bone/70 dark:bg-void;
+    border-radius: 1rem 0.35rem 0.9rem 0.45rem;
+  }
+
+  .writeup pre code {
+    @apply font-mono text-[0.8rem] leading-relaxed;
+  }
+
+  .writeup :not(pre) > code {
+    @apply bg-ink/8 px-1 font-mono text-[0.85em] dark:bg-bone/10;
+  }
+
+  .writeup .hljs-keyword,
+  .writeup .hljs-selector-tag,
+  .writeup .hljs-built_in {
+    color: #ff4d8d;
+  }
+
+  .writeup .hljs-string,
+  .writeup .hljs-attr {
+    color: #17c79a;
+  }
+
+  .writeup .hljs-number,
+  .writeup .hljs-literal {
+    color: #ffb020;
+  }
+
+  .writeup .hljs-comment {
+    color: #ebe5d9;
+    opacity: 0.55;
+  }
+
+  .writeup .hljs-title,
+  .writeup .hljs-function {
+    color: #ddd2ff;
+  }
 }

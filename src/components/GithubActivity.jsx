@@ -4,6 +4,7 @@ import { useTheme } from '../context/theme-context'
 import { SITE } from '../data/site'
 import { useGithubActivity } from '../hooks/useGithubActivity'
 import { useIsWide } from '../hooks/useMediaQuery'
+import { webglAvailable } from '../lib/webgl'
 import { ContributionHeatmap } from './ContributionHeatmap'
 import { Section, SectionHeader } from './Section'
 import { Tag } from './Tag'
@@ -16,7 +17,7 @@ export function GithubActivity() {
   const reducedMotion = useReducedMotion()
   const { data, status } = useGithubActivity()
   const days = data.days ?? []
-  const version = isWide ? '3d' : '2d'
+  const version = isWide && webglAvailable() ? '3d' : '2d'
 
   useEffect(() => {
     const width = typeof window === 'undefined' ? 0 : window.innerWidth

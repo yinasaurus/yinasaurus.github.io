@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Placeholder fossil sketch">
+  <rect width="640" height="360" fill="#171225"/>
+  <ellipse cx="320" cy="190" rx="90" ry="120" fill="#ead7b0" stroke="#ebe5d9" stroke-width="6"/>
+  <text x="320" y="330" text-anchor="middle" fill="#ebe5d9" font-family="ui-monospace, monospace" font-size="18">PLACEHOLDER IMAGE</text>
+</svg>
