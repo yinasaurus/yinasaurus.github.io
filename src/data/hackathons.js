@@ -10,12 +10,12 @@
  */
 export const HACKATHONS = [
   {
-    name: 'Dish rack',
+    name: 'More fun with a robot',
     month: 'Nov',
     year: 2026,
     built:
-      'Hebbian \u00d7 Gemini Robotics and Physical AI Hackathon. An SO-101 racks dishes. The fork goes into the cutlery caddy handle-first.',
-    role: 'Team of four.',
+      'Hebbian \u00d7 Gemini Robotics and Physical AI Hackathon. A robot arm picks up utensils and bowls and places them in the rack. Show a task once, and the system compiles a RUA program so it can run again.',
+    role: 'SMU team of four.',
     links: {
       repo: 'https://github.com/voshch/hackathon-hebbian-rua',
     },

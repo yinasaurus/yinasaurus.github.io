@@ -19,7 +19,7 @@ export const PINNED = ['hackathon-hebbian-rua', 'hack-for-humanity', 'splendor']
 /** One-line impact copy for the homepage featured cards. */
 export const FEATURED_BLURBS = {
   'hackathon-hebbian-rua':
-    'SO-101 dish rack for the Hebbian × Gemini Robotics hackathon. The fork goes into the caddy handle-first.',
+    'A robot arm picks up utensils and bowls and places them in the rack. Show the task once, and it compiles a RUA program.',
   naisc: 'Drift detection so a Singtel churn model stays accurate when the data shifts.',
   'hack-for-humanity': 'Clinic-connected meal companion for anorexia-supportive care.',
   splendor: 'Java Splendor engine with console + web UIs and three AI difficulties.',
@@ -33,11 +33,11 @@ export const EXTRA_PROJECTS = [
   {
     id: 'hackathon-hebbian-rua',
     name: 'hackathon-hebbian-rua',
-    title: 'Dish rack',
+    title: 'More fun with a robot',
     blurb:
-      'An SO-101 racks dishes for the Hebbian × Gemini Robotics hackathon. The fork goes into the cutlery caddy handle-first.',
+      'A robot arm picks up utensils and bowls and places them in the rack. Show the task once, and it compiles a RUA program.',
     details:
-      'Team project on an SO-101, driven through RUA. The task is a dish rack, and cutlery comes first. The fork is held tines-up and lowered handle-first into a caddy compartment, then released. Spoon, teaspoon, and knife use that same place. Chopsticks, plates, and bowls are later.',
+      'SMU team project for the Hebbian × Gemini Robotics hackathon. Washing and racking dishes is constant and tiring, and those jobs are getting harder to staff. The arm picks up utensils and bowls and places them in the rack. Demonstrate each task once and the system compiles a RUA program, so it can be reused instead of reprogrammed.',
     tech: ['Python', 'Gemini', 'RUA'],
     languages: ['Python'],
     frameworks: [],
