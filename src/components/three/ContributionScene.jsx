@@ -186,14 +186,17 @@ export default function ContributionScene({
   }
 
   return (
-    <div ref={wrapper} className="relative h-full w-full overflow-hidden">
+    <div
+      ref={wrapper}
+      className="relative h-full w-full overflow-hidden [&_canvas]:!h-full [&_canvas]:!w-full"
+    >
       <Canvas
         frameloop={frameloop}
         dpr={[1, 1.75]}
         shadows={false}
         orthographic
         camera={{ manual: true, near: 0.1, far: 250, zoom: 1 }}
-        gl={{ antialias: true, alpha: true, powerPreference: 'high-performance', preserveDrawingBuffer: true }}
+        gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
         onPointerMissed={() => setHover(null)}
       >
         <CalendarCamera weeks={weeks} frameH={frameH} />
