@@ -44,9 +44,9 @@ export const EXTRA_PROJECTS = [
     language: 'Python',
     accent: 'volt',
     repo: 'https://github.com/voshch/hackathon-hebbian-rua',
-    live: null,
+    live: 'https://youtu.be/E-mK4S4aPcw',
     updatedAt: '2026-11-30T00:00:00Z',
-    media: { type: 'none', src: '' },
+    media: { type: 'youtube', src: 'E-mK4S4aPcw' },
   },
 ]
 
@@ -59,7 +59,11 @@ export const EXCLUDE_REPOS = [
   'stillpoint',
 ]
 
-export const MEDIA_OVERRIDES = {}
+export const MEDIA_OVERRIDES = {
+  tiktokjam: { type: 'youtube', src: 'D3SosaY-t0o' },
+  'hack-for-humanity': { type: 'youtube', src: 'YRm5mxsqZb0' },
+  hack4health: { type: 'youtube', src: 'OCYeHmcx5ks' },
+}
 
 /** Replace the auto-detected badge list for a repo when Linguist/deps get it wrong. */
 export const TECH_OVERRIDES = {

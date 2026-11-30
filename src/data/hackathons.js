@@ -18,6 +18,7 @@ export const HACKATHONS = [
     role: 'SMU team of four.',
     links: {
       repo: 'https://github.com/voshch/hackathon-hebbian-rua',
+      demo: 'https://youtu.be/E-mK4S4aPcw',
     },
     tech: ['Python', 'Gemini', 'RUA'],
   },
@@ -72,6 +73,7 @@ export const HACKATHONS = [
     links: {
       repo: 'https://github.com/yinasaurus/hack-for-humanity',
       devpost: 'https://devpost.com/software/buddi-5m2k4a',
+      demo: 'https://www.youtube.com/watch?v=YRm5mxsqZb0',
     },
     tech: ['React', 'Express', 'OpenAI'],
   },
@@ -86,6 +88,7 @@ export const HACKATHONS = [
     links: {
       repo: 'https://github.com/yinasaurus/tiktokjam',
       devpost: 'https://devpost.com/software/kpopy-demon-hunter-shopping-copilot',
+      demo: 'https://www.youtube.com/watch?v=D3SosaY-t0o',
     },
     tech: ['Python', 'JavaScript'],
   },
