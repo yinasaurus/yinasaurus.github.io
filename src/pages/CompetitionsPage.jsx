@@ -68,11 +68,12 @@ export function CompetitionsPage() {
           {active === 'hackathons' ? (
             <ul className="grid min-w-0 items-stretch gap-7 md:grid-cols-2">
               {HACKATHONS.map((entry, index) => (
-                <li key={`${entry.name}-${entry.year}`} className="min-w-0">
+                <li key={`${entry.name}-${entry.month}-${entry.year}`} className="min-w-0">
                   <CompetitionCard
                     index={index}
                     title={entry.name}
                     year={entry.year}
+                    month={entry.month}
                     links={entry.links}
                   >
                     <p>{entry.built}</p>

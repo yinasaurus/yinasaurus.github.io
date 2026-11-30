@@ -13,7 +13,7 @@ function filledLinks(links) {
   ].filter(([, href]) => typeof href === 'string' && href.trim())
 }
 
-export function CompetitionCard({ index, eyebrow, title, year, children, links, writeupHref }) {
+export function CompetitionCard({ index, eyebrow, title, year, month, children, links, writeupHref }) {
   const accent = ACCENTS[BAR[index % BAR.length]]
   const outbound = filledLinks(links)
 
@@ -25,9 +25,9 @@ export function CompetitionCard({ index, eyebrow, title, year, children, links, 
           <span className={`font-mono text-xs font-bold ${accent.text}`}>
             {String(index + 1).padStart(2, '0')}
           </span>
-          {year && (
+          {(month || year) && (
             <span className="font-mono text-[0.65rem] tracking-wider text-ink/50 dark:text-bone/50">
-              {year}
+              {[month, year].filter(Boolean).join(' ')}
             </span>
           )}
         </div>

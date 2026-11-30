@@ -19,7 +19,7 @@ export const PINNED = ['hackathon-hebbian-rua', 'hack-for-humanity', 'splendor']
 /** One-line impact copy for the homepage featured cards. */
 export const FEATURED_BLURBS = {
   'hackathon-hebbian-rua':
-    'Simulated SO-101 dish rack for the Hebbian × Gemini Robotics hackathon. The fork goes into the caddy handle-first.',
+    'SO-101 dish rack for the Hebbian × Gemini Robotics hackathon. The fork goes into the caddy handle-first.',
   naisc: 'Drift detection so a Singtel churn model stays accurate when the data shifts.',
   'hack-for-humanity': 'Clinic-connected meal companion for anorexia-supportive care.',
   splendor: 'Java Splendor engine with console + web UIs and three AI difficulties.',
@@ -35,12 +35,12 @@ export const EXTRA_PROJECTS = [
     name: 'hackathon-hebbian-rua',
     title: 'Dish rack',
     blurb:
-      'A simulated SO-101 racks dishes for the Hebbian × Gemini Robotics hackathon. The piece working now sets a fork into the cutlery caddy, handle first.',
+      'An SO-101 racks dishes for the Hebbian × Gemini Robotics hackathon. The fork goes into the cutlery caddy handle-first.',
     details:
-      'Team project on a MuJoCo SO-101, driven through RUA. The task is a dish rack, and cutlery comes first. The fork is held tines-up and lowered handle-first into a caddy compartment, then released. Spoon, teaspoon, and knife use that same place. Chopsticks, plates, and bowls are later.',
-    tech: ['Python', 'MuJoCo', 'Gemini', 'RUA'],
+      'Team project on an SO-101, driven through RUA. The task is a dish rack, and cutlery comes first. The fork is held tines-up and lowered handle-first into a caddy compartment, then released. Spoon, teaspoon, and knife use that same place. Chopsticks, plates, and bowls are later.',
+    tech: ['Python', 'Gemini', 'RUA'],
     languages: ['Python'],
-    frameworks: ['MuJoCo'],
+    frameworks: [],
     language: 'Python',
     accent: 'volt',
     repo: 'https://github.com/voshch/hackathon-hebbian-rua',
