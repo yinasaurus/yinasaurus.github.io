@@ -48,6 +48,42 @@ export const EXTRA_PROJECTS = [
     updatedAt: '2026-11-30T00:00:00Z',
     media: { type: 'youtube', src: 'E-mK4S4aPcw' },
   },
+  {
+    id: 'dejavista',
+    name: 'dejavista',
+    title: 'Dejavista',
+    blurb:
+      'A Chrome extension that tracks fashion browsing and recommends outfits. Team repo, Gemini 3 Hackathon Singapore.',
+    details:
+      'Team project. A Chrome extension that remembers clothes from fashion sites and asks Gemini for a matching outfit and a try-on image.',
+    tech: ['React', 'Gemini', 'Supabase'],
+    languages: ['JavaScript'],
+    frameworks: ['React', 'Supabase'],
+    language: 'JavaScript',
+    accent: 'solar',
+    repo: 'https://github.com/hongyime/dejavista',
+    live: 'https://dejavista.vercel.app',
+    updatedAt: '2026-11-23T21:38:42Z',
+    media: { type: 'none', src: '' },
+  },
+  {
+    id: 'stillpoint',
+    name: 'stillpoint',
+    title: 'Stillpoint',
+    blurb:
+      'A scroll-through 3D space that gets quieter across five scenes. Four hidden moments of calm unlock a breathing-synced ending.',
+    details:
+      'Solo project for the 3D Websites Hackathon. A scroll-through 3D space that gets quieter across five scenes. Four hidden moments of calm unlock a breathing-synced ending.',
+    tech: ['React', 'Three.js', 'Vite'],
+    languages: ['JavaScript'],
+    frameworks: ['React', 'Three.js', 'Vite'],
+    language: 'JavaScript',
+    accent: 'jade',
+    repo: 'https://github.com/yinasaurus/stillpoint',
+    live: 'https://stillpoint3d.vercel.app',
+    updatedAt: '2026-08-21T00:00:00Z',
+    media: { type: 'none', src: '' },
+  },
 ]
 
 export const EXCLUDE_REPOS = [
@@ -56,13 +92,19 @@ export const EXCLUDE_REPOS = [
   'mobile',
   'e-waste',
   'wad-grp-proj',
-  'stillpoint',
+  'dejavistaa',
+  'spm-topic-sharing',
+  'ci-demo-SPM',
+  'naisc',
+  'organicchemgame',
+  'medibuddy',
 ]
 
 export const MEDIA_OVERRIDES = {
   tiktokjam: { type: 'youtube', src: 'D3SosaY-t0o' },
   'hack-for-humanity': { type: 'youtube', src: 'YRm5mxsqZb0' },
   hack4health: { type: 'youtube', src: 'OCYeHmcx5ks' },
+  'aura-astronaut-health-twin': { type: 'youtube', src: 'S4u8WEXfdJs' },
 }
 
 /** Replace the auto-detected badge list for a repo when Linguist/deps get it wrong. */
@@ -78,7 +120,9 @@ export const TITLE_OVERRIDES = {
   'e-waste': 'E-Waste',
   sgtelemahjong: 'SG Tele Mahjong',
   organicchemgame: 'Organic Chem Game',
-  tiktokjam: 'TikTok Jam',
+  tiktokjam: 'Shopping Copilot',
+  'hack-for-humanity': 'Buddi',
+  'aura-astronaut-health-twin': 'AURA',
   hack4health: 'Hack4Health',
   naisc: 'NAISC',
   splendor: 'Splendor',
@@ -86,8 +130,6 @@ export const TITLE_OVERRIDES = {
 
 /** Used when GitHub has no description / README worth showing. */
 export const BLURB_OVERRIDES = {
-  dejavistaa:
-    'A place to capture the spots you’ve been to and the ones you keep meaning to revisit.',
   'e-waste':
     'An e-waste awareness and recycling project — making it easier to figure out where old electronics should go.',
   'wad-grp-proj':
@@ -96,6 +138,8 @@ export const BLURB_OVERRIDES = {
     'NAISC Singtel 2026 — detect, quantify, and mitigate data drift so a churn model still holds when the distribution shifts.',
   splendor:
     'A CS102 Java Splendor engine with console and web UIs, plus easy, medium, and hard AI.',
+  tiktokjam:
+    'An offline agent that tracks what a shopper wants, asks a clarifying question, and ranks a 50,000-item Amazon catalog.',
 }
 
 export const ACCENTS = {

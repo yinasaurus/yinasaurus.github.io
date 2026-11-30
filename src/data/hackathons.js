@@ -36,20 +36,6 @@ export const HACKATHONS = [
     tech: ['React', 'TypeScript', 'Three.js'],
   },
   {
-    name: 'Silverwatch',
-    month: 'Sep–Oct',
-    year: 2026,
-    built:
-      'Databricks AI Social Impact Challenge, Singapore. Ranks towns by how many seniors living alone each Active Ageing Centre has to serve, now and through 2030.',
-    role: 'Team of two.',
-    learned:
-      'On a small dataset, a simpler model we backtested beat a tuned one that had overfit.',
-    links: {
-      devpost: 'https://devpost.com/software/silverwatch',
-    },
-    tech: ['Python', 'Pandas', 'SQL'],
-  },
-  {
     name: 'Buddi',
     month: 'Sep',
     year: 2026,
@@ -110,14 +96,25 @@ export const HACKATHONS = [
     tech: ['React', 'Three.js', 'Vite'],
   },
   {
-    name: 'Dejavistaa',
+    name: 'Hack4Health',
+    year: 2026,
+    built: 'Pre-Visit Passport.',
+    links: {
+      repo: 'https://github.com/yinasaurus/hack4health',
+      demo: 'https://youtu.be/OCYeHmcx5ks',
+    },
+    tech: ['TypeScript'],
+  },
+  {
+    name: 'Dejavista',
     month: 'Jan',
     year: 2026,
     built:
       'Gemini 3 Hackathon Singapore. A Chrome extension that remembers clothes from fashion sites and asks Gemini for a matching outfit and a try-on image.',
+    role: 'Team project.',
     links: {
-      repo: 'https://github.com/yinasaurus/dejavistaa',
-      demo: 'https://dejavistaa.vercel.app',
+      repo: 'https://github.com/hongyime/dejavista',
+      demo: 'https://dejavista.vercel.app',
     },
     tech: ['React', 'Gemini', 'Supabase'],
   },
