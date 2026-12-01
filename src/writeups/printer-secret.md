@@ -1,6 +1,5 @@
 ---
 title: "My Printer has a Secret"
-date: 2026-09-19
 ctf: "TISC 2026"
 ---
 
@@ -18,7 +17,7 @@ I read the sheet first, which is lucky, because the first `TISC{` you pull out o
 
 The square is a High Capacity Color Barcode. Triangles pointing up and down, 36 across, 8 colours, so each one is 3 bits. I sampled the middle of each triangle on the scan itself, not a photo of the screen, and kept the mapping that started with `https://`. That link is a zip of the level 2 brief.
 
-Then the yellow specks. I thought QR for a second. They are printer tracking dots. Filter for that pale yellow and the margin is the same little block copied over and over. On the grid, a dot on the line is 0, and a dot shifted off the line is 1. The copies match, so one block is enough. Read it across as ASCII and that is the zip password. I am leaving the password and the link off this page.
+Then the yellow specks. I thought QR for a second. They are printer tracking dots. Boost the pale yellow, red and green high and blue lower, and punch out the saturated colour-tag square. The margin is the same little block copied over and over, about 10 px apart: a 16 by 16 lattice with a 14 by 14 occupied core. The copies match, so one block is enough. Read which cells are occupied, as ASCII, and that is the zip password. I am leaving the password and the link off this page.
 
 ![Colour triangle tag from the cover sheet](/writeups/printer-secret-colortag.png)
 

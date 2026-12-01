@@ -13,9 +13,9 @@ A ticket kiosk. Lanes are `visitor`, a retired `visitor/express`, and an open `v
 
 ## What I did
 
-Asking for `visitor/priority` is rejected. The kiosk checks the lane after one decode and refuses a `/`. The gate decodes the saved lane again before it routes.
+I used `curl.exe` to read the pages, and Python 3 for the ticket. Asking for `visitor/priority` is rejected. The kiosk checks the lane after one decode and refuses a `/`. The gate decodes the saved lane again before it routes.
 
-I issued the lane so that one decode still left `%2f` in the signed label. There is no slash in that string, so the kiosk signs it. The gate decodes `%2f` to `/` and routes that same signature to `visitor/priority`.
+I issued `GET /issue?name=guest&lane=visitor%252fpriority`. One decode still leaves `%2f` in the signed label. There is no slash in that string, so the kiosk signs it. The gate decodes `%2f` to `/` and routes that same signature to `visitor/priority`.
 
 ## Flag
 

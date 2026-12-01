@@ -13,7 +13,7 @@ The firmware is not a player for the log. It is a state machine. Replay the CAN 
 
 ## What I did
 
-The image is a small x64 PE. `.lift` starts with `LIFTST8`, a count of 132, then records XORed with `0xA5`, then a CRC the maintenance card already prints. Each record is state now, state next, input byte, label.
+I used Python and the standard library for the layout, the CRC, and the replay. Capstone was only for finding the record layout. The image is a small x64 PE. `.lift` starts with `LIFTST8`, a count of 132, then records XORed with `0xA5`, then a CRC the maintenance card already prints. Each record is state now, state next, input byte, label.
 
 The handler ignores every CAN id except `0x321`. On a match it takes the first edge whose current state and input byte agree, moves, and emits the label. A miss does nothing. `.data` is empty on disk, so the state starts at 0.
 

@@ -13,9 +13,15 @@ The midnight file is only tokens. The live cards are the dictionary, and the `|`
 
 ## What I did
 
-Retired cards are the old spelling. Card 0 maps `play` to `P7`, and card 4 maps `dont|play` to `K2|P7`. The live cards use the leet spelling for those same tokens: `d0n7`, `pL4y`, and `_` for `SP`. Card 2 also gives `CYBLTZ2026{` and `}`.
+I used Python and the standard library. Retired cards are the old spelling. Card 0 maps `play` to `P7`, and card 4 maps `dont|play` to `K2|P7`. The live cards use the leet spelling for those same tokens: `d0n7`, `pL4y`, and `_` for `SP`. Card 2 also gives `CYBLTZ2026{` and `}`.
 
-Split midnight on `|`, replace each token, and join with `|` again. Dropping the separators is what the scoreboard rejects.
+Split midnight on `|`, replace each token, and join with `|` again:
+
+```python
+flag = "|".join(token_to_plain[token] for token in midnight.split("|"))
+```
+
+Dropping the separators is what the scoreboard rejects.
 
 ## Flag
 

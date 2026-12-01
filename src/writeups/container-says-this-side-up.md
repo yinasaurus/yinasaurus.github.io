@@ -13,7 +13,7 @@ The manifest desk, container `AF-2602`. The local sample uses `BK-DEMO-2602` and
 
 ## What I did
 
-A normal request is HTML, and the booking reference is missing. The response says another representation exists: `Accept: application/json`. That JSON has `_sealed_booking_ref`. Anything else gets a 406. Post that reference to `/release`.
+I used `curl.exe`, because in PowerShell `curl` is `Invoke-WebRequest`, then Python 3 for the release. A normal request is HTML, and the booking reference is missing. The response says another representation exists: `Accept: application/json`. That JSON has `_sealed_booking_ref` set to `BK-2602-1CBE3B57FA44037077A75FEF`. Anything else gets a 406. Post that reference to `/release`.
 
 ## Flag
 

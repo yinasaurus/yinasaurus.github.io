@@ -15,7 +15,22 @@ Ten pictures of Layla. The trail is in the EXIF, and each comment is a walk on a
 
 ![One of the ten Layla screenshots](/writeups/roam-logs-layla.jpg)
 
-Nothing is stuck on after the JPEG. Each file has an EXIF UserComment, tag `0x9286`. The middle token is not a word. `QAZXC` is a path: Q down through A to Z, then right along X and C. That is an L.
+I used Python 3 and Pillow. Nothing is stuck on after the JPEG. Each file has an EXIF UserComment, tag `0x9286`. The middle token is the walk:
+
+```
+QAZXC
+ZSEDCSD
+RGYGB
+TGBNM
+CFTGBFG
+VFRTYHGFB
+WSXCVFRE
+BHUJMHJ
+XDRFTGB
+YTRFGHNBV
+```
+
+`QAZXC` is a path: Q down through A to Z, then right along X and C. That is an L.
 
 Log 2 is the one that makes the rule obvious. `ZSEDCSD` is an A, crossbar included. Log 7 looks like a D with a gap, because E stops one key short of W. The note says some patterns are easier seen than read. Close that gap and it is an O. In order the ten shapes are `LAYLAROAMS`.
 

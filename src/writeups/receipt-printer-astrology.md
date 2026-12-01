@@ -13,7 +13,7 @@ The serial capture is a bitmap of the receipt. One bad frame is the static. The 
 
 ## What I did
 
-Skip eight idle-high samples. Each frame is start 0, eight data bits low bit first, even parity, stop 1, then one idle sample. One frame fails parity and its data bits are all zero, so drop that `0x00`. Everything else begins with `RAST`.
+I used Python and the standard library. Skip eight idle-high samples. Each frame is start 0, eight data bits low bit first, even parity, stop 1, then one idle sample. One frame fails parity and its data bits are all zero, so drop that `0x00`. Everything else begins with `RAST`.
 
 The header says width 204 and height 7. Rows are packed with no padding, MSB first. Split the columns into groups of six. Five columns are a glyph and the sixth is a blank. All 34 glyphs match the font table.
 

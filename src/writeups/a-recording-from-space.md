@@ -13,7 +13,7 @@ One FLAC, 48 kHz. The decoder treats it as Scottie 1: a 1900 Hz leader, a short 
 
 ## What I did
 
-The tone is the pixel. 1500 Hz is black and 2300 Hz is white. Lock the sync pulses, sample each colour in that order, and save the RGB image. The raw picture is noisy. The cleaned code reads.
+I decoded it in Python with numpy, scipy, Pillow, and miniaudio. The tone is the pixel. 1500 Hz is black and 2300 Hz is white. Lock the sync pulses, sample each colour in that order, and save the RGB image. The raw picture is noisy. The cleaned code reads.
 
 ![Scottie 1 picture decoded from the recording](/writeups/space-sstv.png)
 
@@ -23,4 +23,4 @@ The tone is the pixel. 1500 Hz is black and 2300 Hz is white. Lock the sync puls
 
 `83ThRwrmBavUgykzMdqfdWu2aisXRqaNzcynYKw7W3AQ`
 
-That string is not wrapped in `CYBLTZ2026{}` anywhere in the notes.
+The folder has the decoder and `qr.png`, and no writeup note. Nothing there wraps this string in `CYBLTZ2026{}`.

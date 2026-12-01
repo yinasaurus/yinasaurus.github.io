@@ -13,7 +13,7 @@ Every receipt was encrypted with the same XOR stream. The known order is long en
 
 ## What I did
 
-Known, morning, and noon start with the same 13 ciphertext bytes, and the known order starts with `ORDER|table=0`. The next byte changes with the table number, then `|drink` matches again. So it is one keystream on every receipt.
+I used Python 3 and the standard library. Known, morning, and noon start with the same 13 ciphertext bytes, and the known order starts with `ORDER|table=0`. The next byte changes with the table number, then `|drink` matches again. So it is one keystream on every receipt.
 
 XOR the known receipt with the known order. XOR that stream back onto the other receipts. Morning and noon come out as normal orders, which is the check. Midnight is the flag. The stream also repeats every 32 bytes, but the known order is already longer than midnight, so the period is not needed.
 

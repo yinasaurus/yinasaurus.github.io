@@ -13,7 +13,7 @@ ContinuityDesk. The login form is already filled in.
 
 ## What I did
 
-The tenant audit is all harbor, and none of it is an admin login. It also says four foreign rows were omitted, and that the export view keeps them. Two of those share one ticket: a snapshot created by `svc_snapshot`, then an incident replay. The payroll row and the Orchid SSO row are decoys.
+I used Python 3 and the standard library. On PowerShell the manual requests need `curl.exe`, because `curl` is `Invoke-WebRequest`. The tenant audit is all harbor, and none of it is an admin login. It also says four foreign rows were omitted, and that the export view keeps them. Two of those share one ticket: a snapshot created by `svc_snapshot`, then an incident replay. The payroll row and the Orchid SSO row are decoys.
 
 The ticket is a locked admin-incident snapshot. Its manifest has `ui`, `request`, and `storage`. The UI says no human admin logged in and masks the owner as `i***`, Head of Trust and Safety. The request fragment is the call support actually replayed, with that same masked handle.
 

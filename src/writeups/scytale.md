@@ -13,7 +13,26 @@ The workbench game. Rod A is diameter 4, B is 6, C is 3. The strips are in the p
 
 ## What I did
 
-Wind the strip so letters on the same face are one diameter apart, then read face by face. Each strip fits every rod. Strip 1 on rod B is the old clock tower. Strip 2 on rod C is nine pm. Strip 3 on rod A is the password silver falcon. The `X` characters are padding. Where the rods and strips are hidden does not change the cipher.
+I unwrapped the strips in Python. The rods and strips in the page script are:
+
+```
+Rod A  diameter 4
+Rod B  diameter 6
+Rod C  diameter 3
+
+Strip 1  TTAHLWHICEOEENEOCRMGILKXEPSDTXELTCOX
+Strip 2  ADERWRRAAIIFVTTEFEAORTRDNTAIHRNEKECXPOXMUXARXNIX
+Strip 3  TRNIHDSEEIARSSYAESITCITTRLTHEVOETETMPRHEAFEESACTSLOIWCUNOORG
+```
+
+Wind the strip so letters on the same face are one diameter apart, then read face by face:
+
+```python
+def unwrap(text, diameter):
+    return "".join(text[face::diameter] for face in range(diameter))
+```
+
+Each strip fits every rod. Strip 1 on rod B comes out as `THEMEETINGPLACEISTHEOLDCLOCKTOWERXXX`. Strip 2 on rod C comes out as `ARRIVEATNINEPMANDWAITFORTHECOURIERAFTERDARKXXXXX`. Strip 3 on rod A comes out as `THESECRETPASSWORDISSILVERFALCONSAYITTOTHECOURIERATTHEMEETING`. The `X` characters are padding. Drop them and the words are the old clock tower, nine pm, and silver falcon. Where the rods and strips are hidden does not change the cipher.
 
 Submit `OLD CLOCK TOWER / NINE PM / SILVER FALCON`.
 

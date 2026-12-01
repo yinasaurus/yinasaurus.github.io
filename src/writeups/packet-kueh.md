@@ -13,9 +13,9 @@ Most record IDs show up twice. The CRC keeps one copy, and following `next` from
 
 ## What I did
 
-The checksum is the CRC32 of the line before the last `|`. Seven lines match, and they are the chain `0 → 4 → 1 → 6 → 2 → 5 → 3 → 255`. The other copy of each ID fails the CRC. Record 20 has a valid CRC and decodes to `training-order`, but nothing points at it.
+I used Python and the standard library. The checksum is the CRC32 of the line before the last `|`. Seven lines match, and they are the chain `0 → 4 → 1 → 6 → 2 → 5 → 3 → 255`. The other copy of each ID fails the CRC. Record 20 has a valid CRC and decodes to `training-order`, but nothing points at it.
 
-Join the seven pieces and Base64-decode them.
+Join the seven pieces. In chain order they concatenate to `Q1lCTFRaMjAyNntsNHkzcjVfYjNmMHIzX2YxbGwxbkd9`. Base64-decode that.
 
 ## Flag
 
