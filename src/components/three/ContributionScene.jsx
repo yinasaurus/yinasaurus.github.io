@@ -2,6 +2,7 @@ import { Canvas, useThree } from '@react-three/fiber'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Color, Object3D, Vector3 } from 'three'
 import { fillGrid, LEVELS, LEVELS_DARK, levelIndex } from '../../lib/contributionGrid'
+import { WEBGL_GL } from '../../lib/webgl'
 
 /**
  * One instanced cube per day — a real 7 × ~52 GitHub calendar, not a strip.
@@ -196,7 +197,7 @@ export default function ContributionScene({
         shadows={false}
         orthographic
         camera={{ manual: true, near: 0.1, far: 250, zoom: 1 }}
-        gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
+        gl={WEBGL_GL}
         onPointerMissed={() => setHover(null)}
       >
         <CalendarCamera weeks={weeks} frameH={frameH} />

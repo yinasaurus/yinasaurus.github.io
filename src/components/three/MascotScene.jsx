@@ -3,6 +3,7 @@ import { Canvas, useThree } from '@react-three/fiber'
 import { Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { CanvasTexture } from 'three'
 import { useGlobalPointerRef } from '../../hooks/usePointerParallax'
+import { WEBGL_GL } from '../../lib/webgl'
 import { MODEL, Yinasaurus } from './Yinasaurus'
 
 useGLTF.preload(MODEL)
@@ -54,7 +55,7 @@ export default function MascotScene({ isDark = false, quality = 'high', reducedM
         // Shadow maps are off; the shadow under the mascot is a painted
         // gradient (see `SoftShadow`), which is far cheaper.
         shadows={false}
-        gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
+        gl={WEBGL_GL}
         flat
       >
         {/* Generous frame so head, tail and feet stay inside the canvas

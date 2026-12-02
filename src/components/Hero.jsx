@@ -3,7 +3,7 @@ import { Suspense, lazy, useRef, useState } from 'react'
 import { useWipeNavigate } from '../context/WipeNavigate'
 import { useTheme } from '../context/theme-context'
 import { SITE } from '../data/site'
-import { webglAvailable } from '../lib/webgl'
+import { useWebGLAvailable } from '../lib/webgl'
 import { useIsMobile, useIsTouch } from '../hooks/useMediaQuery'
 import { usePointerParallax } from '../hooks/usePointerParallax'
 import { useTypewriter } from '../hooks/useTypewriter'
@@ -32,7 +32,7 @@ export function Hero() {
   const shiftY = useTransform(y, (value) => value * 10)
   const [roarToken, setRoarToken] = useState(0)
   const roaring = useRef(false)
-  const gl = webglAvailable()
+  const gl = useWebGLAvailable()
 
   const roar = () => {
     if (roaring.current) return
