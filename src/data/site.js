@@ -20,6 +20,5 @@ export const NAV_LINKS = [
   { id: 'stack', label: 'Skills', hash: 'stack' },
   { id: 'projects', label: 'Projects', to: '/projects' },
   { id: 'competitions', label: 'Competitions', to: '/competitions' },
-  { id: 'activity', label: 'Activity', hash: 'activity' },
   { id: 'contact', label: 'Contact', hash: 'contact' },
 ]

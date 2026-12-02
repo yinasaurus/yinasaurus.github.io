@@ -13,18 +13,6 @@
  */
 export const GITHUB_LOGIN = 'yinasaurus'
 
-/** Homepage featured row — order is display order. Missing repos are skipped. */
-export const PINNED = ['hackathon-hebbian-rua', 'hack-for-humanity', 'splendor']
-
-/** One-line impact copy for the homepage featured cards. */
-export const FEATURED_BLURBS = {
-  'hackathon-hebbian-rua':
-    'A robot arm picks up utensils and bowls and places them in the rack. Show the task once, and it compiles a RUA program.',
-  naisc: 'Drift detection so a Singtel churn model stays accurate when the data shifts.',
-  'hack-for-humanity': 'Clinic-connected meal companion for anorexia-supportive care.',
-  splendor: 'Java Splendor engine with console + web UIs and three AI difficulties.',
-}
-
 /**
  * Projects that are not under yinasaurus. Kept here so a GitHub refresh
  * cannot drop them. Listed ahead of the generated repos.

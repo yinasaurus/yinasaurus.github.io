@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion'
 import { scrollReveal } from '../lib/motion'
 import { ClawMark } from './DinoMarks'
+import { GithubActivity } from './GithubActivity'
 import { Section, SectionHeader } from './Section'
 
 const FACTS = [
@@ -15,7 +16,7 @@ export function About() {
   return (
     <Section id="about" className="pb-20 md:pb-28">
       <SectionHeader
-        index="02"
+        index="01"
         label="About"
         title={
           <>
@@ -59,6 +60,7 @@ export function About() {
           ))}
         </motion.dl>
       </motion.div>
+      <GithubActivity />
     </Section>
   )
 }

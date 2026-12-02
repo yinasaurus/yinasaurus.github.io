@@ -89,7 +89,7 @@ export function Navbar() {
                 {active === link.id && (
                   <motion.span
                     layoutId="nav-marker"
-                    transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                    transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
                     className="absolute -bottom-0.5 left-0 h-0.5 w-full bg-punch"
                   />
                 )}

@@ -5,7 +5,6 @@ import { SITE } from '../data/site'
 import { useGithubActivity } from '../hooks/useGithubActivity'
 import { useMediaQuery } from '../hooks/useMediaQuery'
 import { ContributionHeatmap } from './ContributionHeatmap'
-import { Section, SectionHeader } from './Section'
 import { Tag } from './Tag'
 
 const ContributionScene = lazy(() => import('./three/ContributionScene'))
@@ -24,17 +23,10 @@ export function GithubActivity() {
   }, [isWide, version])
 
   return (
-    <Section id="activity" className="pb-12 md:pb-16">
-      <SectionHeader
-        index="04"
-        label="Activity"
-        accent="text-jade"
-        stacked
-        title="This year’s commits"
-        lead="Live GitHub calendar — cubes on a wide screen, a swipeable grid on a phone."
-      />
+    <div id="activity" className="mt-16 border-t-2 border-ink/15 pt-10 md:mt-20 dark:border-bone/15">
+      <h3 className="text-2xl font-bold">This year’s commits</h3>
 
-      <div className="relative mt-2 w-full min-w-0" data-activity-version={version}>
+      <div className="relative mt-8 w-full min-w-0" data-activity-version={version}>
         {version === '3d' ? (
           <div className="h-[500px] w-full overflow-hidden">
             <CalendarErrorBoundary fallback={<ContributionHeatmap days={days} isDark={isDark} />}>
@@ -74,7 +66,7 @@ export function GithubActivity() {
           </ul>
         )}
       </div>
-    </Section>
+    </div>
   )
 }
 

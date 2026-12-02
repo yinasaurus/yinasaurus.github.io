@@ -5,8 +5,8 @@ import { Box3, Group, MathUtils } from 'three'
 
 export const MODEL = '/models/triceratops-final.glb'
 
-/** Tweak if the imported mesh sits too big or small. Grounding is bbox-based. */
-const SCALE = 0.006
+/** Sketchfab's node matrix is about 40×. 0.01 puts the animal in the hero frame. */
+const SCALE = 0.01
 
 /**
  * Base yaw on the wrapping group (not the tilt ref — useFrame overwrites that).

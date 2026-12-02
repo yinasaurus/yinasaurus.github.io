@@ -23,7 +23,7 @@ export function ProjectsGrid() {
         label="Projects"
         accent="text-punch"
         title="Projects"
-        lead="Newest first. Tap a card for the stack and the longer story — featured three are on the home page."
+        lead="Newest first. Tap a card for the stack and the longer story."
       />
 
       {PROJECTS.length === 0 ? (
