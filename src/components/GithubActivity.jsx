@@ -23,48 +23,53 @@ export function GithubActivity() {
   }, [isWide, version])
 
   return (
-    <div id="activity" className="mt-16 border-t-2 border-ink/15 pt-10 md:mt-20 dark:border-bone/15">
-      <h3 className="text-2xl font-bold">This year’s commits</h3>
+    <div
+      id="activity"
+      className="relative left-1/2 mt-16 w-screen -translate-x-1/2 border-t-2 border-ink/15 bg-paper pt-10 md:mt-20 dark:border-bone/15 dark:bg-void"
+    >
+      <div className="mx-auto w-full max-w-6xl px-6 sm:px-10">
+        <h3 className="text-2xl font-bold">This year’s commits</h3>
 
-      <div className="relative mt-8 w-full min-w-0" data-activity-version={version}>
-        {version === '3d' ? (
-          <div className="h-[500px] w-full overflow-hidden">
-            <CalendarErrorBoundary fallback={<ContributionHeatmap days={days} isDark={isDark} />}>
-              <Suspense fallback={<ContributionHeatmap days={days} isDark={isDark} />}>
-                <ContributionScene
-                  days={days}
-                  isDark={isDark}
-                  reducedMotion={Boolean(reducedMotion)}
-                />
-              </Suspense>
-            </CalendarErrorBoundary>
-          </div>
-        ) : (
-          <ContributionHeatmap days={days} isDark={isDark} />
-        )}
-      </div>
-      <div className="rule mt-5 flex flex-col gap-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-8">
-        <p className="micro text-ink/55 dark:text-bone/55">
-          {status === 'loading' && `Excavating @${SITE.handle}…`}
-          {status === 'ready' && (
-            <>
-              {data.total.toLocaleString()} contributions in {data.year}
-              {data.source === 'public' && ' · public feed'}
-              {data.source === 'graphql' && ' · live from GitHub'}
-            </>
+        <div className="relative mt-8 w-full min-w-0" data-activity-version={version}>
+          {version === '3d' ? (
+            <div className="h-[500px] w-full overflow-hidden">
+              <CalendarErrorBoundary fallback={<ContributionHeatmap days={days} isDark={isDark} />}>
+                <Suspense fallback={<ContributionHeatmap days={days} isDark={isDark} />}>
+                  <ContributionScene
+                    days={days}
+                    isDark={isDark}
+                    reducedMotion={Boolean(reducedMotion)}
+                  />
+                </Suspense>
+              </CalendarErrorBoundary>
+            </div>
+          ) : (
+            <ContributionHeatmap days={days} isDark={isDark} />
           )}
-          {status === 'fallback' && 'Stand-in grid — GitHub was unreachable.'}
-          {status === 'rate-limited' && 'Rate limited — try again later.'}
-        </p>
-        {data.languages.length > 0 && (
-          <ul className="flex flex-wrap gap-2">
-            {data.languages.map((lang) => (
-              <li key={lang.name}>
-                <Tag label={lang.name} />
-              </li>
-            ))}
-          </ul>
-        )}
+        </div>
+        <div className="rule mt-5 flex flex-col gap-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-8">
+          <p className="micro text-ink/55 dark:text-bone/55">
+            {status === 'loading' && `Excavating @${SITE.handle}…`}
+            {status === 'ready' && (
+              <>
+                {data.total.toLocaleString()} contributions in {data.year}
+                {data.source === 'public' && ' · public feed'}
+                {data.source === 'graphql' && ' · live from GitHub'}
+              </>
+            )}
+            {status === 'fallback' && 'Stand-in grid — GitHub was unreachable.'}
+            {status === 'rate-limited' && 'Rate limited — try again later.'}
+          </p>
+          {data.languages.length > 0 && (
+            <ul className="flex flex-wrap gap-2">
+              {data.languages.map((lang) => (
+                <li key={lang.name}>
+                  <Tag label={lang.name} />
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
       </div>
     </div>
   )
